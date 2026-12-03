@@ -25,12 +25,10 @@ class GenreChip extends StatelessWidget {
         decoration: BoxDecoration(
           color: isSelected ? AppTheme.primaryRed : AppTheme.surface,
           borderRadius: BorderRadius.circular(20),
-          border: Border.override(
             border: Border.all(
               color: isSelected ? AppTheme.primaryRed : Colors.white10,
               width: 1.2,
             ),
-          ).border,
           boxShadow: isSelected
               ? [
                   BoxShadow(

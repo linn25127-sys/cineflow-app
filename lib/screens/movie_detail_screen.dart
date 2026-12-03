@@ -217,7 +217,7 @@ class MovieDetailScreen extends StatelessWidget {
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppTheme.primaryRed,
                             padding: const EdgeInsets.symmetric(vertical: 14),
-                            shape: RoundedRectangle.circular(14),
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
                             elevation: 8,
                             shadowColor: AppTheme.primaryRed.withValues(
                               alpha: 0.4,
